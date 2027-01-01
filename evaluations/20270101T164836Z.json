@@ -1,0 +1,167 @@
+{
+  "evaluated_forecasts": 400,
+  "fall": {
+    "average_precision": 0.06234795658394222,
+    "brier": 0.023959625835074102,
+    "calibration_bins": [
+      {
+        "high": 0.1,
+        "low": 0.0,
+        "mean_probability": 0.018160864618469566,
+        "n": 132629,
+        "observed_rate": 0.021978601964879475
+      },
+      {
+        "high": 0.2,
+        "low": 0.1,
+        "mean_probability": 0.13558977294171218,
+        "n": 2196,
+        "observed_rate": 0.0942622950819672
+      },
+      {
+        "high": 0.30000000000000004,
+        "low": 0.2,
+        "mean_probability": 0.2446041509037328,
+        "n": 509,
+        "observed_rate": 0.0825147347740668
+      },
+      {
+        "high": 0.4,
+        "low": 0.30000000000000004,
+        "mean_probability": 0.3479945610526316,
+        "n": 247,
+        "observed_rate": 0.08906882591093117
+      },
+      {
+        "high": 0.5,
+        "low": 0.4,
+        "mean_probability": 0.4471599240229886,
+        "n": 261,
+        "observed_rate": 0.14559386973180077
+      },
+      {
+        "high": 0.6000000000000001,
+        "low": 0.5,
+        "mean_probability": 0.5463698008928571,
+        "n": 56,
+        "observed_rate": 0.08928571428571429
+      },
+      {
+        "high": 0.7000000000000001,
+        "low": 0.6000000000000001,
+        "mean_probability": 0.6559233213043477,
+        "n": 46,
+        "observed_rate": 0.15217391304347827
+      },
+      {
+        "high": 0.8,
+        "low": 0.7000000000000001,
+        "mean_probability": 0.745912112,
+        "n": 45,
+        "observed_rate": 0.2
+      },
+      {
+        "high": 0.9,
+        "low": 0.8,
+        "mean_probability": 0.8437025244444444,
+        "n": 36,
+        "observed_rate": 0.05555555555555555
+      },
+      {
+        "high": 1.0,
+        "low": 0.9,
+        "mean_probability": 0.9569580656969696,
+        "n": 33,
+        "observed_rate": 0.5151515151515151
+      }
+    ],
+    "log_loss": 0.10942793801070655,
+    "n": 136058,
+    "positives": 3264,
+    "prevalence": 0.023989769069073484
+  },
+  "integration_authorized": false,
+  "label_version": 2,
+  "paired_rows": 136058,
+  "rise": {
+    "average_precision": 0.09390492508175242,
+    "brier": 0.006718411941644164,
+    "calibration_bins": [
+      {
+        "high": 0.1,
+        "low": 0.0,
+        "mean_probability": 0.006524252016925205,
+        "n": 133765,
+        "observed_rate": 0.00423130116248645
+      },
+      {
+        "high": 0.2,
+        "low": 0.1,
+        "mean_probability": 0.14240681119957535,
+        "n": 942,
+        "observed_rate": 0.09341825902335456
+      },
+      {
+        "high": 0.30000000000000004,
+        "low": 0.2,
+        "mean_probability": 0.2437866527363184,
+        "n": 402,
+        "observed_rate": 0.14925373134328357
+      },
+      {
+        "high": 0.4,
+        "low": 0.30000000000000004,
+        "mean_probability": 0.34489174285106383,
+        "n": 235,
+        "observed_rate": 0.12340425531914893
+      },
+      {
+        "high": 0.5,
+        "low": 0.4,
+        "mean_probability": 0.44813147125827824,
+        "n": 453,
+        "observed_rate": 0.052980132450331126
+      },
+      {
+        "high": 0.6000000000000001,
+        "low": 0.5,
+        "mean_probability": 0.5470878383516482,
+        "n": 91,
+        "observed_rate": 0.0989010989010989
+      },
+      {
+        "high": 0.7000000000000001,
+        "low": 0.6000000000000001,
+        "mean_probability": 0.65375449075,
+        "n": 80,
+        "observed_rate": 0.275
+      },
+      {
+        "high": 0.8,
+        "low": 0.7000000000000001,
+        "mean_probability": 0.7448126123880597,
+        "n": 67,
+        "observed_rate": 0.14925373134328357
+      },
+      {
+        "high": 0.9,
+        "low": 0.8,
+        "mean_probability": 0.8362093928571429,
+        "n": 21,
+        "observed_rate": 0.38095238095238093
+      },
+      {
+        "high": 1.0,
+        "low": 0.9,
+        "mean_probability": 0.935926955,
+        "n": 2,
+        "observed_rate": 0.5
+      }
+    ],
+    "log_loss": 0.03082451871706265,
+    "n": 136058,
+    "positives": 817,
+    "prevalence": 0.006004792073968455
+  },
+  "status": "EVALUATED"
+}
